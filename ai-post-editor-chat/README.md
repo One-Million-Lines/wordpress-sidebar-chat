@@ -1,6 +1,6 @@
 # AI Post Editor Chat
 
-AI Post Editor Chat is a GPL-licensed WordPress plugin that embeds a provider-neutral conversational writing assistant in Gutenberg. Version 1.2.0 implements the production editor flow described in [`ai-post-editor-chat-specification.md`](ai-post-editor-chat-specification.md).
+AI Post Editor Chat is a GPL-licensed WordPress plugin that embeds a provider-neutral conversational writing assistant in Gutenberg. Version 1.2.1 implements the production editor flow described in [`ai-post-editor-chat-specification.md`](ai-post-editor-chat-specification.md).
 
 The plugin treats Gutenberg formatting as data. Existing-post changes use top-level block operations, while full replacement is limited to blank-post creation and explicit whole-post requests. AI changes stay unsaved until the editor uses WordPress's normal controls.
 
@@ -52,7 +52,7 @@ Constants take precedence over database values. Database keys are encrypted with
 
 ## Release
 
-Version `1.2.0` is the current stable release. Install the signed-off ZIP from the project releases, configure a provider, and review the data-transfer notice before the first request. AI output is always treated as untrusted and validated before it can change the open editor.
+Version `1.2.1` is the current stable release. Install the signed-off ZIP from the project releases, configure a provider, and review the data-transfer notice before the first request. AI output is always treated as untrusted and validated before it can change the open editor.
 
 Run release commands from this directory:
 

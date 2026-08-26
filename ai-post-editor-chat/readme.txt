@@ -4,7 +4,7 @@ Tags: ai, gutenberg, writing, editor, openai
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -69,7 +69,7 @@ An administrator can enable OpenAI image generation in **Settings > AI Post Edit
 
 = Where can I get the complete source code? =
 
-The preferred-form PHP, JavaScript, styles, tests, build configuration, and contributor documentation for version 1.2.0 are available at https://ai-post-editor-chat.admin440955.chatgpt.site/downloads/ai-post-editor-chat-1.2.0-source.zip.
+The preferred-form PHP, JavaScript, styles, tests, build configuration, and contributor documentation for version 1.2.1 are available at https://ai-post-editor-chat.admin440955.chatgpt.site/downloads/ai-post-editor-chat-1.2.1-source.zip.
 
 == Privacy ==
 

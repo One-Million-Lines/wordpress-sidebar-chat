@@ -92,13 +92,14 @@ final class ImageController {
 			return $image;
 		}
 
-		return $this->create_attachment( (string) $image['bytes'], $prompt, $post_id );
+		return $this->create_attachment( (string) $image['bytes'], $prompt, $post_body, $post_id );
 	}
 
-	private function create_attachment( string $bytes, string $prompt, int $post_id ): array|WP_Error {
+	private function create_attachment( string $bytes, string $prompt, string $post_body, int $post_id ): array|WP_Error {
 		require_once ABSPATH . 'wp-admin/includes/image.php';
 
-		$filename = 'ai-generated-' . gmdate( 'Ymd-His' ) . '-' . wp_generate_password( 6, false, false ) . '.png';
+		$title    = $this->image_title( $prompt, $post_body );
+		$filename = $this->image_filename( $title );
 		$upload   = wp_upload_bits( $filename, null, $bytes );
 		if ( ! empty( $upload['error'] ) || empty( $upload['file'] ) || empty( $upload['url'] ) ) {
 			return new WP_Error( 'aipec_image_upload_failed', __( 'The generated image could not be stored in the media library.', 'ai-post-editor-chat' ), array( 'status' => 500 ) );
@@ -114,7 +115,7 @@ final class ImageController {
 			array(
 				'guid'           => $upload['url'],
 				'post_mime_type' => 'image/png',
-				'post_title'     => wp_trim_words( sanitize_text_field( $prompt ), 10, '' ),
+				'post_title'     => $title,
 				'post_content'   => '',
 				'post_status'    => 'inherit',
 			),
@@ -129,12 +130,40 @@ final class ImageController {
 
 		$metadata = wp_generate_attachment_metadata( $attachment_id, $upload['file'] );
 		wp_update_attachment_metadata( $attachment_id, $metadata );
-		update_post_meta( $attachment_id, '_wp_attachment_image_alt', sanitize_text_field( $prompt ) );
+		update_post_meta( $attachment_id, '_wp_attachment_image_alt', $title );
 
 		return array(
 			'attachment_id' => $attachment_id,
 			'url'           => esc_url_raw( $upload['url'] ),
-			'alt'           => sanitize_text_field( $prompt ),
+			'alt'           => $title,
+		);
+	}
+
+	private function image_title( string $prompt, string $post_body ): string {
+		$text = trim( $prompt . ' ' . $post_body );
+		$text = wp_strip_all_tags( strip_shortcodes( $text ) );
+		$text = html_entity_decode( $text, ENT_QUOTES | ENT_HTML5, get_bloginfo( 'charset' ) );
+		$text = preg_replace( '/\s+/', ' ', $text ) ?? '';
+		$text = trim( sanitize_text_field( $text ) );
+
+		if ( '' === $text ) {
+			return __( 'AI generated image', 'ai-post-editor-chat' );
+		}
+
+		return wp_trim_words( $text, 12, '' );
+	}
+
+	private function image_filename( string $title ): string {
+		$slug = sanitize_title( $title );
+		if ( '' === $slug ) {
+			$slug = 'ai-generated-image';
+		}
+
+		return sprintf(
+			'%s-%s-%s.png',
+			$slug,
+			gmdate( 'Ymd-His' ),
+			strtolower( wp_generate_password( 4, false, false ) )
 		);
 	}
 }

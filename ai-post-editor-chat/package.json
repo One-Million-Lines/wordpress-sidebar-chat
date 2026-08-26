@@ -1,6 +1,6 @@
 {
   "name": "ai-post-editor-chat",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Gutenberg sidebar client for AI Post Editor Chat.",
   "license": "GPL-2.0-or-later",
