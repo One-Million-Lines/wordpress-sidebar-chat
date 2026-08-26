@@ -1,0 +1,19 @@
+# Changelog
+
+All notable changes will be documented here. The project follows semantic versioning.
+
+## [Unreleased]
+
+- Nothing yet.
+
+## [1.0.0] - 2026-08-26
+
+- Added installable WordPress plugin bootstrap and idempotent database migration.
+- Added custom capability, role defaults, private chat history, retention cleanup, and uninstall controls.
+- Added encrypted API key storage with configuration-constant precedence.
+- Added OpenAI and Anthropic adapters behind a provider registry/router.
+- Added strict structured response, edit policy, snapshot, rate limit, and generated-content validation.
+- Added Gutenberg sidebar with current unsaved snapshots, review/apply/discard, stale protection, Stop, and Undo.
+- Added React settings interface, model discovery, connection testing, usage endpoint, documentation, and initial PHP tests.
+- Added per-user, configuration-versioned data-transfer acknowledgement and provider privacy links.
+- Added persistent proposal applied/discarded status, stale-proposal retry, redacted diagnostics, and release packaging.

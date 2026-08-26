@@ -1,0 +1,804 @@
+# AI Post Editor Chat translation template.
+# Copyright (C) 2026 AI Post Editor Chat contributors
+# This file is distributed under the same license as the AI Post Editor Chat package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Post Editor Chat 1.1.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-26 15:10+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/editor/Sidebar.js:482
+#, javascript-format
+msgid "%1$s · %2$d title characters · %3$d body characters"
+msgstr ""
+
+#: src/editor/Sidebar.js:587
+#, javascript-format
+msgid "%1$s · %2$s · %3$d tokens"
+msgstr ""
+
+#: src/editor/Proposal.js:25
+#, javascript-format
+msgid "%d block operation"
+msgid_plural "%d block operations"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/editor/Sidebar.js:662
+#, javascript-format
+msgid "%s privacy policy"
+msgstr ""
+
+#: src/settings/index.js:749
+msgid "30 days"
+msgstr ""
+
+#: src/settings/index.js:742
+msgid "7 days"
+msgstr ""
+
+#: src/settings/index.js:756
+msgid "90 days"
+msgstr ""
+
+#: src/settings/index.js:184
+msgid "A custom model must support strict JSON Schema output."
+msgstr ""
+
+#: src/editor/index.js:14 src/editor/index.js:18 src/editor/Sidebar.js:27
+#: src/editor/Sidebar.js:425 src/editor/Sidebar.js:710
+msgid "AI Editor"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:22 includes/Admin/SettingsPage.php:23
+msgid "AI Post Editor"
+msgstr ""
+
+#: src/editor/Sidebar.js:321
+msgid "AI changes were applied to the editor. The post was not saved."
+msgstr ""
+
+#: src/settings/index.js:59
+msgid "API key updated."
+msgstr ""
+
+#: src/editor/Sidebar.js:240
+msgid "Accept the AI data transfer notice before sending."
+msgstr ""
+
+#: src/editor/Composer.js:14
+msgid "Add CTA"
+msgstr ""
+
+#: src/editor/Composer.js:13
+msgid "Add FAQ"
+msgstr ""
+
+#: src/settings/index.js:405
+msgid "Advanced"
+msgstr ""
+
+#: src/settings/index.js:362
+msgid "All AI chat history was deleted."
+msgstr ""
+
+#: src/settings/index.js:612
+msgid "Allow Authors to use AI Editor"
+msgstr ""
+
+#: src/settings/index.js:237
+msgid "Allow editors to generate images with OpenAI"
+msgstr ""
+
+#: src/settings/index.js:477
+msgid "Allow editors to switch model"
+msgstr ""
+
+#: src/settings/index.js:467
+msgid "Allow editors to switch provider"
+msgstr ""
+
+#: includes/Support/RateLimiter.php:20
+msgid "An AI request is already running for this post."
+msgstr ""
+
+#: src/settings/index.js:710
+msgid "Anthropic privacy URL"
+msgstr ""
+
+#: src/editor/Proposal.js:69
+msgid "Apply"
+msgstr ""
+
+#: src/settings/index.js:551
+msgid "Apply mode"
+msgstr ""
+
+#: src/editor/Composer.js:79
+msgid "Ask AI Editor"
+msgstr ""
+
+#: src/editor/Sidebar.js:559
+msgid ""
+"Ask for a complete draft, a focused block edit, or feedback on the current "
+"post."
+msgstr ""
+
+#: src/settings/index.js:565
+msgid "Auto-apply with Undo"
+msgstr ""
+
+#: src/editor/Sidebar.js:650
+msgid "Before you send"
+msgstr ""
+
+#: src/editor/Sidebar.js:364
+msgid ""
+"Changes applied to the editor. The post has not been saved or published."
+msgstr ""
+
+#: src/editor/Sidebar.js:533
+msgid "Chat history"
+msgstr ""
+
+#: src/settings/index.js:622
+msgid "Chat history messages sent"
+msgstr ""
+
+#: src/settings/index.js:726
+msgid "Chat history retention"
+msgstr ""
+
+#: src/settings/index.js:572
+msgid "Chat only"
+msgstr ""
+
+#: src/editor/Sidebar.js:460
+msgid "Collapse"
+msgstr ""
+
+#: src/settings/index.js:147
+msgid "Compatible model"
+msgstr ""
+
+#: src/settings/index.js:76
+msgid "Compatible models refreshed."
+msgstr ""
+
+#: src/settings/index.js:252
+msgid "Configure an OpenAI API key before enabling image generation."
+msgstr ""
+
+#: src/settings/index.js:103
+msgid "Configured"
+msgstr ""
+
+#: src/settings/index.js:58
+msgid "Connection succeeded."
+msgstr ""
+
+#: src/settings/index.js:874
+msgid "Daily request limit (0 disables)"
+msgstr ""
+
+#: src/settings/index.js:889
+msgid "Daily token budget (0 disables)"
+msgstr ""
+
+#: src/settings/index.js:278
+msgid "Default image quality"
+msgstr ""
+
+#: src/settings/index.js:268
+msgid "Default image size"
+msgstr ""
+
+#: src/settings/index.js:450
+msgid "Default provider"
+msgstr ""
+
+#: src/settings/index.js:819
+msgid "Delete all chat history"
+msgstr ""
+
+#: src/settings/index.js:788
+msgid "Delete all plugin data on uninstall"
+msgstr ""
+
+#: src/settings/index.js:139
+msgid "Delete key"
+msgstr ""
+
+#: src/editor/Composer.js:76
+msgid "Describe the image to create"
+msgstr ""
+
+#: src/editor/Proposal.js:76
+msgid "Discard"
+msgstr ""
+
+#: src/settings/index.js:602
+msgid "Display quick actions"
+msgstr ""
+
+#: src/settings/index.js:917
+msgid "Download redacted diagnostics"
+msgstr ""
+
+#: src/settings/index.js:399
+msgid "Editing behavior"
+msgstr ""
+
+#: src/settings/index.js:88
+msgid "Enabled"
+msgstr ""
+
+#: includes/REST/ImageController.php:61
+msgid "Enter a shorter, non-empty image prompt."
+msgstr ""
+
+#: includes/REST/ChatController.php:114
+msgid "Enter a shorter, non-empty request."
+msgstr ""
+
+#: src/editor/Proposal.js:18
+msgid "Entire body"
+msgstr ""
+
+#: src/editor/Sidebar.js:476
+msgid "Entire post included"
+msgstr ""
+
+#: src/editor/Sidebar.js:461
+msgid "Expand"
+msgstr ""
+
+#: src/settings/index.js:487
+msgid "Fail over to a secondary provider"
+msgstr ""
+
+#: src/editor/Composer.js:37
+msgid "Generate an image instead of editing the post"
+msgstr ""
+
+#: src/editor/Sidebar.js:603
+msgid "Generating your image…"
+msgstr ""
+
+#: src/settings/index.js:529
+msgid "Global editorial instruction"
+msgstr ""
+
+#: src/settings/index.js:829
+msgid "HTTP timeout (seconds)"
+msgstr ""
+
+#: src/settings/index.js:287
+msgid "High"
+msgstr ""
+
+#: src/editor/Sidebar.js:451
+msgid "History"
+msgstr ""
+
+#: src/editor/Sidebar.js:685
+msgid "I understand and agree"
+msgstr ""
+
+#: src/editor/Sidebar.js:204
+msgid ""
+"Image generated and inserted at the current editor position. The post has "
+"not been saved."
+msgstr ""
+
+#: src/settings/index.js:228
+msgid "Image generation"
+msgstr ""
+
+#: src/settings/index.js:231
+msgid ""
+"Image generation is a separate OpenAI-only request. It sends only the image "
+"prompt, creates a media-library attachment, and inserts an Image block "
+"without saving the post."
+msgstr ""
+
+#: src/editor/Sidebar.js:80
+#, javascript-format
+msgid ""
+"Image generation is configured for %s. Select that provider to enable it."
+msgstr ""
+
+#: includes/REST/ImageController.php:58
+msgid "Image generation is not enabled by an administrator."
+msgstr ""
+
+#: src/editor/Composer.js:12
+msgid "Improve title"
+msgstr ""
+
+#: src/editor/Composer.js:10
+msgid "Improve writing"
+msgstr ""
+
+#: src/settings/index.js:584
+msgid "Include entire current title and body (required in version 1)"
+msgstr ""
+
+#: src/settings/index.js:592
+msgid "Include selected block details"
+msgstr ""
+
+#: src/settings/index.js:763
+msgid "Indefinite"
+msgstr ""
+
+#: src/settings/index.js:395
+msgid "Instructions"
+msgstr ""
+
+#: includes/Admin/SettingsPage.php:46
+msgid "Loading AI Post Editor settings…"
+msgstr ""
+
+#: src/settings/index.js:320
+msgid "Loading settings…"
+msgstr ""
+
+#: src/settings/index.js:281
+msgid "Low"
+msgstr ""
+
+#: src/editor/Composer.js:11
+msgid "Make shorter"
+msgstr ""
+
+#: src/settings/index.js:197
+msgid "Maximum output tokens"
+msgstr ""
+
+#: src/settings/index.js:283
+msgid "Medium"
+msgstr ""
+
+#: src/settings/index.js:904
+msgid "Metadata-only debug logging"
+msgstr ""
+
+#: src/editor/Sidebar.js:516
+msgid "Model"
+msgstr ""
+
+#: src/settings/index.js:175
+msgid "Model ID"
+msgstr ""
+
+#: src/editor/Sidebar.js:443
+msgid "New"
+msgstr ""
+
+#: src/settings/index.js:118
+msgid "New API key"
+msgstr ""
+
+#: includes/Data/ThreadRepository.php:28
+msgid "New chat"
+msgstr ""
+
+#: src/editor/Proposal.js:54
+msgid "New title"
+msgstr ""
+
+#: src/settings/index.js:106
+msgid "No API key saved."
+msgstr ""
+
+#: includes/REST/ChatController.php:131
+msgid "No enabled AI provider is configured for this request."
+msgstr ""
+
+#: src/editor/Sidebar.js:547
+msgid "No previous chats for this post."
+msgstr ""
+
+#: src/editor/Sidebar.js:429
+msgid "Not configured"
+msgstr ""
+
+#: includes/REST/UsageController.php:45
+msgid "Only administrators can access site-wide AI usage."
+msgstr ""
+
+#: includes/REST/SettingsController.php:70
+msgid "Only administrators can manage AI Editor settings."
+msgstr ""
+
+#: includes/REST/ImageController.php:68
+msgid "OpenAI image generation is not configured."
+msgstr ""
+
+#: src/settings/index.js:258
+msgid "OpenAI image model"
+msgstr ""
+
+#: src/settings/index.js:694
+msgid "OpenAI privacy URL"
+msgstr ""
+
+#: src/settings/index.js:652
+msgid "Post body character limit"
+msgstr ""
+
+#: src/settings/index.js:403
+msgid "Privacy and data"
+msgstr ""
+
+#: src/settings/index.js:638
+msgid "Prompt character limit"
+msgstr ""
+
+#: src/editor/Proposal.js:37 src/editor/Proposal.js:39
+msgid "Proposed changes"
+msgstr ""
+
+#: src/editor/Sidebar.js:630
+msgid "Proposed changes discarded."
+msgstr ""
+
+#: src/editor/Sidebar.js:502
+msgid "Provider"
+msgstr ""
+
+#: src/settings/index.js:391
+msgid "Providers"
+msgstr ""
+
+#: src/editor/Composer.js:57
+msgid "Quick actions"
+msgstr ""
+
+#: src/settings/index.js:194
+msgid "Refresh models"
+msgstr ""
+
+#: src/settings/index.js:858
+msgid "Requests per minute per user"
+msgstr ""
+
+#: src/settings/index.js:679
+msgid "Require editors to acknowledge AI data transfer"
+msgstr ""
+
+#: src/settings/index.js:845
+msgid "Retry count"
+msgstr ""
+
+#: src/editor/Proposal.js:47
+msgid "Review against latest"
+msgstr ""
+
+#: includes/REST/ChatController.php:91
+msgid "Review and accept the AI data transfer notice before sending this post."
+msgstr ""
+
+#: src/settings/index.js:558
+msgid "Review before apply"
+msgstr ""
+
+#: src/settings/index.js:392
+msgid "Routing"
+msgstr ""
+
+#: includes/REST/SettingsController.php:146
+msgid "Save an API key before testing the provider."
+msgstr ""
+
+#: src/settings/index.js:130
+msgid "Save key"
+msgstr ""
+
+#: src/settings/index.js:931
+msgid "Save settings"
+msgstr ""
+
+#: src/settings/index.js:501
+msgid "Secondary provider"
+msgstr ""
+
+#: src/settings/index.js:508
+msgid "Select provider"
+msgstr ""
+
+#. translators: %s: selected Gutenberg block name.
+#: src/editor/Sidebar.js:494
+#, javascript-format
+msgid "Selected: %s"
+msgstr ""
+
+#: src/editor/Composer.js:111
+msgid "Send"
+msgstr ""
+
+#: src/settings/index.js:735
+msgid "Session only"
+msgstr ""
+
+#: src/editor/Sidebar.js:469
+msgid "Settings"
+msgstr ""
+
+#: src/settings/index.js:341
+msgid "Settings saved."
+msgstr ""
+
+#: src/editor/Sidebar.js:29
+msgid "Status"
+msgstr ""
+
+#: src/editor/Composer.js:103
+msgid "Stop"
+msgstr ""
+
+#: src/settings/index.js:778
+msgid "Store usage metrics"
+msgstr ""
+
+#: src/settings/index.js:217
+msgid "Test connection"
+msgstr ""
+
+#: includes/REST/ThreadController.php:99 includes/REST/ChatController.php:167
+msgid "That private chat thread is unavailable."
+msgstr ""
+
+#: src/editor/Sidebar.js:385
+msgid "The AI edit was undone."
+msgstr ""
+
+#: includes/REST/ChatController.php:253
+msgid ""
+"The AI proposed replacing the whole post for a focused request. No changes "
+"were made."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:36
+msgid "The AI provider could not be reached. Try again."
+msgstr ""
+
+#: includes/AI/AnthropicProvider.php:97 includes/AI/OpenAIProvider.php:121
+msgid "The AI provider declined this request. No changes were proposed."
+msgstr ""
+
+#: includes/AI/OpenAIProvider.php:190
+msgid "The AI provider did not return a valid image."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:96
+msgid "The AI provider did not return the required structured response."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:21
+msgid "The AI provider endpoint is not permitted."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:73
+msgid "The AI provider is temporarily rate limited. Try again shortly."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:74
+msgid "The AI provider is temporarily unavailable. Try again."
+msgstr ""
+
+#: includes/AI/ProviderRouter.php:49
+msgid "The AI provider is unavailable."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:72
+msgid ""
+"The AI provider rejected its API key. Ask an administrator to check the "
+"configuration."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:75
+msgid ""
+"The AI provider rejected this request. Check the configured model and limits."
+msgstr ""
+
+#: includes/REST/ImageController.php:103
+msgid "The AI provider returned an invalid image."
+msgstr ""
+
+#: includes/AI/AbstractProvider.php:54
+msgid "The AI provider returned an unreadable response."
+msgstr ""
+
+#: src/editor/Sidebar.js:337
+msgid "The AI request failed. No changes were applied."
+msgstr ""
+
+#: includes/AI/ResponseValidator.php:107
+msgid "The AI response could not be safely validated. No changes were applied."
+msgstr ""
+
+#: includes/AI/AnthropicProvider.php:107 includes/AI/OpenAIProvider.php:108
+msgid ""
+"The AI response reached its output limit before completing the edit proposal."
+msgstr ""
+
+#: includes/Content/SnapshotValidator.php:24
+msgid ""
+"The complete post is too large for the configured limit. Nothing was sent to "
+"an AI provider."
+msgstr ""
+
+#: src/editor/Sidebar.js:276
+msgid ""
+"The complete post is too large for the configured limit. Nothing was sent."
+msgstr ""
+
+#: includes/AI/ProviderRouter.php:23
+msgid "The configured AI provider is unavailable."
+msgstr ""
+
+#: includes/AI/OpenAIProvider.php:153
+msgid "The configured OpenAI image model is not supported."
+msgstr ""
+
+#: includes/REST/ImageController.php:71
+msgid "The configured OpenAI image model is unavailable."
+msgstr ""
+
+#: includes/Plugin.php:115
+msgid ""
+"The current post title, body, your prompt, and recent AI chat messages will "
+"be sent to the configured AI provider. Do not use the assistant for content "
+"you are not permitted to share."
+msgstr ""
+
+#: src/settings/index.js:673
+msgid ""
+"The current unsaved post and recent chat are transferred to the selected "
+"provider. API keys stay on the server. Submitted post bodies are not stored "
+"in chat history."
+msgstr ""
+
+#: includes/Content/SnapshotValidator.php:61
+msgid "The editor block map is invalid. Please try again."
+msgstr ""
+
+#: includes/Content/SnapshotValidator.php:46
+msgid "The editor snapshot could not be verified. Please try again."
+msgstr ""
+
+#: includes/REST/ImageController.php:97
+msgid "The generated image could not be stored in the media library."
+msgstr ""
+
+#: src/editor/Sidebar.js:217
+msgid "The image could not be generated. No post changes were made."
+msgstr ""
+
+#: src/editor/Proposal.js:43
+msgid ""
+"The post changed while AI was responding. Review the same request against "
+"the latest post, or discard this proposal."
+msgstr ""
+
+#: includes/Content/SnapshotValidator.php:34
+msgid "The post contains more top-level blocks than the configured limit."
+msgstr ""
+
+#: includes/REST/ChatController.php:146
+msgid "The selected AI provider does not have an API key."
+msgstr ""
+
+#: includes/AI/ProviderRouter.php:33
+msgid ""
+"The selected model is not marked as compatible with structured editing "
+"responses."
+msgstr ""
+
+#: includes/AI/AnthropicProvider.php:140
+msgid "This AI provider is not configured for image generation."
+msgstr ""
+
+#: includes/REST/ChatController.php:102
+msgid "This editor or post type is not supported."
+msgstr ""
+
+#: src/settings/index.js:541
+msgid ""
+"This instruction is included in every request, after non-overridable "
+"security rules. It is visible only to administrators."
+msgstr ""
+
+#: src/settings/index.js:111
+msgid "This key is controlled by wp-config.php and is never revealed here."
+msgstr ""
+
+#: includes/REST/ModelController.php:47
+msgid "This provider does not have an API key."
+msgstr ""
+
+#: src/editor/Composer.js:41
+msgid ""
+"This sends only your image prompt, adds a new Media Library attachment, and "
+"inserts an Image block at the current insertion point."
+msgstr ""
+
+#: src/editor/Proposal.js:15
+msgid "Title"
+msgstr ""
+
+#: src/settings/index.js:803
+msgid "Type DELETE ALL AI CHAT HISTORY to confirm"
+msgstr ""
+
+#: src/editor/Sidebar.js:644
+msgid "Undo AI edit"
+msgstr ""
+
+#: src/editor/Sidebar.js:717
+msgid ""
+"Wait for the AI request to finish, or use Stop before closing the expanded "
+"editor."
+msgstr ""
+
+#: src/settings/index.js:491
+msgid ""
+"When enabled, the same post content may be sent to the secondary provider "
+"after a transient failure."
+msgstr ""
+
+#: src/editor/Sidebar.js:607
+msgid "Working with the complete current post…"
+msgstr ""
+
+#: src/editor/Sidebar.js:24
+msgid "You"
+msgstr ""
+
+#: includes/REST/ThreadController.php:92
+msgid "You cannot access AI chat for this post."
+msgstr ""
+
+#: includes/REST/ModelController.php:35
+msgid "You cannot access AI provider models."
+msgstr ""
+
+#: includes/REST/PrivacyController.php:42
+msgid "You cannot acknowledge AI data transfer for this account."
+msgstr ""
+
+#: includes/REST/ImageController.php:50
+msgid "You cannot generate an image for this post."
+msgstr ""
+
+#: includes/REST/ChatController.php:79
+msgid "You do not have permission to use AI editing for this post."
+msgstr ""
+
+#: includes/Support/RateLimiter.php:33
+msgid "You have reached the per-minute AI request limit. Try again shortly."
+msgstr ""
+
+#: includes/Support/RateLimiter.php:47
+msgid "You have reached today’s AI request limit."
+msgstr ""
+
+#: includes/Support/RateLimiter.php:58
+msgid "You have reached today’s AI token budget."
+msgstr ""
+
+#: src/settings/index.js:248
+msgid ""
+"Your OpenAI organization may need image-model access or verification. The "
+"request is rejected safely if the configured model is unavailable."
+msgstr ""

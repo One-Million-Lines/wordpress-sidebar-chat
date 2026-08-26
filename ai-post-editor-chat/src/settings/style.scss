@@ -1,0 +1,53 @@
+.aipec-settings {
+	max-width: 980px;
+}
+
+.aipec-settings .components-tab-panel__tabs {
+	border-bottom: 1px solid #c3c4c7;
+	margin-bottom: 20px;
+}
+
+.aipec-settings .components-tab-panel__tabs-item.is-active {
+	box-shadow: inset 0 -3px #2271b1;
+}
+
+.aipec-settings-panel {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 20px;
+}
+
+.aipec-settings-card {
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.aipec-settings-card h2 {
+	margin-top: 0;
+}
+
+.aipec-settings-actions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 16px;
+}
+
+.aipec-settings-save {
+	position: sticky;
+	bottom: 0;
+	margin-top: 20px;
+	padding: 12px;
+	background: rgba(240, 240, 241, 0.94);
+	border-top: 1px solid #c3c4c7;
+	text-align: right;
+}
+
+.aipec-settings-loading {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 24px;
+}

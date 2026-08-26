@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ruleset name="AI Post Editor Chat">
+	<description>WordPress coding standards for AI Post Editor Chat.</description>
+	<file>ai-post-editor-chat.php</file>
+	<file>includes</file>
+	<file>uninstall.php</file>
+	<exclude-pattern>vendor/*</exclude-pattern>
+	<arg name="basepath" value="."/>
+	<arg name="colors"/>
+	<rule ref="WordPress">
+		<!-- PSR-4 class names and paths are an explicit architecture requirement. -->
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+		<!-- Typed signatures keep routine internal methods self-documenting. -->
+		<exclude name="Squiz.Commenting.ClassComment.Missing"/>
+		<exclude name="Squiz.Commenting.FunctionComment.Missing"/>
+	</rule>
+	<config name="minimum_supported_wp_version" value="6.8"/>
+	<config name="testVersion" value="8.1-"/>
+</ruleset>

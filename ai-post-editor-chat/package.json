@@ -1,0 +1,23 @@
+{
+  "name": "ai-post-editor-chat",
+  "version": "1.1.1",
+  "private": true,
+  "description": "Gutenberg sidebar client for AI Post Editor Chat.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style src/editor/style.scss src/settings/style.scss",
+    "test:unit": "wp-scripts test-unit-js",
+    "format": "wp-scripts format src"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.22.0",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=20"
+  }
+}
