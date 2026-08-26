@@ -1,6 +1,6 @@
 # AI Post Editor Chat
 
-AI Post Editor Chat is a GPL-licensed WordPress plugin that embeds a provider-neutral conversational writing assistant in Gutenberg. Version 1.1.0 implements the production editor flow described in [`ai-post-editor-chat-specification.md`](ai-post-editor-chat-specification.md).
+AI Post Editor Chat is a GPL-licensed WordPress plugin that embeds a provider-neutral conversational writing assistant in Gutenberg. Version 1.2.0 implements the production editor flow described in [`ai-post-editor-chat-specification.md`](ai-post-editor-chat-specification.md).
 
 The plugin treats Gutenberg formatting as data. Existing-post changes use top-level block operations, while full replacement is limited to blank-post creation and explicit whole-post requests. AI changes stay unsaved until the editor uses WordPress's normal controls.
 
@@ -37,7 +37,7 @@ The plugin has no production Composer dependency. Its fallback PSR-4 loader make
 
 Neither adapter enables provider tools, browsing, code execution, or persistent provider conversation state.
 
-When explicitly enabled by an administrator, the OpenAI adapter can also make a separate image-only request to the fixed Images API. It sends the image prompt—not the post snapshot—then stores the returned PNG as a WordPress Media Library attachment and inserts an Image block into the unsaved editor state.
+When explicitly enabled by an administrator, the OpenAI adapter can also make a separate image-only request to the fixed Images API. It sends the image prompt and any selected post text; if no text is selected, it sends the complete post body as context. It then stores the returned PNG as a WordPress Media Library attachment and inserts an Image block into the unsaved editor state.
 
 ## Configuration
 
@@ -52,6 +52,17 @@ Constants take precedence over database values. Database keys are encrypted with
 
 ## Release
 
-Version `1.1.0` is the current stable release. Install the signed-off ZIP from the project releases, configure a provider, and review the data-transfer notice before the first request. AI output is always treated as untrusted and validated before it can change the open editor.
+Version `1.2.0` is the current stable release. Install the signed-off ZIP from the project releases, configure a provider, and review the data-transfer notice before the first request. AI output is always treated as untrusted and validated before it can change the open editor.
+
+Run release commands from this directory:
+
+```sh
+npm run release
+npm run release -- patch
+npm run release -- minor
+npm run release -- major
+```
+
+The no-argument command rebuilds and packages the current version. The `patch`, `minor`, and `major` variants update the plugin version in the PHP header/constant, npm package files, WordPress readme, README, and translation template before rebuilding and packaging.
 
 See [SECURITY.md](SECURITY.md), [PRIVACY.md](PRIVACY.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md), and [CHANGELOG.md](CHANGELOG.md).

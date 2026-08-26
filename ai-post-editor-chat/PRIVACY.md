@@ -4,7 +4,7 @@ AI Post Editor Chat has no analytics, telemetry, advertisements, or remotely loa
 
 When an editor sends a request, WordPress transfers the current unsaved title, complete serialized block content, optional selected-block details, the editor's prompt, and the configured number of recent visible chat messages to the selected OpenAI or Anthropic API. Configured failover may transfer the same request to the secondary provider after a transient failure. No request is sent until the editor accepts the current data-transfer notice when acknowledgement is enabled.
 
-If an administrator enables image generation, an image-only request transfers only the editor's image prompt to the configured OpenAI image model. The returned image is stored as a WordPress Media Library attachment immediately and then inserted into the unsaved editor state. Image generation is never enabled by default.
+If an administrator enables image generation, an image request transfers the editor's image prompt and selected post text to the configured OpenAI image model. If no text is selected, it transfers the complete post body instead. The returned image is stored as a WordPress Media Library attachment immediately and then inserted into the unsaved editor state. Image generation is never enabled by default.
 
 API keys remain server-side. Database-stored keys use authenticated encryption; `wp-config.php` constants are preferred. The plugin stores visible prompts, replies, proposal summaries, provider/model identifiers, status, and optional token counts according to the configured retention period. It does not store submitted post snapshots in its chat tables or logs.
 

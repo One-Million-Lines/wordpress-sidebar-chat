@@ -14,7 +14,11 @@ import Composer from './Composer';
 import MessageText from './MessageText';
 import Proposal from './Proposal';
 import { applyProposal, undoProposal } from './apply-edits';
-import { captureEditorSnapshot, currentEditorHash } from './context';
+import {
+	captureEditorSnapshot,
+	currentEditorHash,
+	selectedPostText,
+} from './context';
 import { validateProposalBlocks } from './validation';
 
 const config = window.aipecEditorConfig || { settings: {} };
@@ -177,6 +181,7 @@ function ChatContent( { expanded, onToggleExpanded } ) {
 	};
 
 	const generateImage = async ( prompt ) => {
+		const imageContext = selectedPostText() || editorState.content;
 		setBusy( true );
 		setError( '' );
 		setMessages( ( current ) => [
@@ -192,7 +197,7 @@ function ChatContent( { expanded, onToggleExpanded } ) {
 				data: {
 					post_id: editorState.postId,
 					prompt,
-					post_body: editorState.content,
+					post_body: imageContext,
 				},
 				signal: controller.signal,
 			} );

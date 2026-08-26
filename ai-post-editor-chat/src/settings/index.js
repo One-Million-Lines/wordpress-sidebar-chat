@@ -228,7 +228,7 @@ function ImageGenerationCard( { settings, secrets, updateSetting } ) {
 			<h2>{ __( 'Image generation', 'ai-post-editor-chat' ) }</h2>
 			<Notice status="info" isDismissible={ false }>
 				{ __(
-					'Image generation is a separate OpenAI-only request. It sends only the image prompt, creates a media-library attachment, and inserts an Image block without saving the post.',
+					'Image generation is a separate OpenAI-only request. It sends the image prompt and selected post text, or the entire post when no text is selected, creates a media-library attachment, and inserts an Image block without saving the post.',
 					'ai-post-editor-chat'
 				) }
 			</Notice>

@@ -3,7 +3,7 @@
  * Plugin Name:       AI Post Editor Chat
  * Plugin URI:        https://wordpress.org/plugins/ai-post-editor-chat/
  * Description:       A safe, provider-neutral AI writing assistant for the Gutenberg editor.
- * Version:           1.1.1
+ * Version:           1.2.0
  * Requires at least: 6.8
  * Requires PHP:      8.1
  * Author:            AI Post Editor Chat Contributors
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AIPEC_VERSION', '1.1.1' );
+define( 'AIPEC_VERSION', '1.2.0' );
 define( 'AIPEC_SETTINGS_SCHEMA_VERSION', '1.0.0' );
 define( 'AIPEC_DATABASE_SCHEMA_VERSION', '1.0.0' );
 define( 'AIPEC_FILE', __FILE__ );

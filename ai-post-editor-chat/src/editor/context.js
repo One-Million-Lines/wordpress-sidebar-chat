@@ -1,6 +1,35 @@
 import { select } from '@wordpress/data';
 import { serialize } from '@wordpress/blocks';
 
+export function selectedPostText() {
+	const editorElement = document.querySelector(
+		'.block-editor-rich-text__editable'
+	);
+	const selection = editorElement?.ownerDocument.defaultView?.getSelection();
+	if (
+		! selection ||
+		selection.isCollapsed ||
+		! selection.toString().trim()
+	) {
+		return '';
+	}
+
+	const isEditorText = ( node ) => {
+		const element =
+			node?.nodeType === window.Node.TEXT_NODE
+				? node.parentElement
+				: node;
+		return Boolean(
+			element?.closest?.( '.block-editor-rich-text__editable' )
+		);
+	};
+
+	return isEditorText( selection.anchorNode ) &&
+		isEditorText( selection.focusNode )
+		? selection.toString().trim()
+		: '';
+}
+
 export async function hashSnapshot( title, content ) {
 	const bytes = new TextEncoder().encode( `${ title }\n${ content }` );
 	const digest = await window.crypto.subtle.digest( 'SHA-256', bytes );

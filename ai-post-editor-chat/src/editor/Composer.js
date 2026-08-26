@@ -38,7 +38,7 @@ export default function Composer( {
 						'ai-post-editor-chat'
 					) }
 					help={ __(
-						'This sends only your image prompt, adds a new Media Library attachment, and inserts an Image block at the current insertion point.',
+						'This sends your image prompt and the selected post text, or the entire post when no text is selected. It adds a new Media Library attachment and inserts an Image block at the current insertion point.',
 						'ai-post-editor-chat'
 					) }
 					checked={ imageMode }

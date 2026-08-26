@@ -4,7 +4,7 @@ Tags: ai, gutenberg, writing, editor, openai
 Requires at least: 6.8
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.1
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -65,15 +65,15 @@ No. The provider-neutral router serves the LiteLLM-like role, and the adapters u
 
 = Can editors generate images? =
 
-An administrator can enable OpenAI image generation in **Settings > AI Post Editor > Providers** after configuring a supported GPT Image model. Editors then choose **Generate an image instead of editing the post** and submit an image-only prompt. The plugin sends only that prompt, creates a Media Library attachment, and inserts an Image block at the current insertion point. The attachment is created immediately; the post remains unsaved until the editor uses WordPress's normal save controls.
+An administrator can enable OpenAI image generation in **Settings > AI Post Editor > Providers** after configuring a supported GPT Image model. Editors then choose **Generate an image instead of editing the post** and submit an image-only prompt. The plugin sends that prompt plus selected post text, or the complete post body when no text is selected, creates a Media Library attachment, and inserts an Image block at the current insertion point. The attachment is created immediately; the post remains unsaved until the editor uses WordPress's normal save controls.
 
 = Where can I get the complete source code? =
 
-The preferred-form PHP, JavaScript, styles, tests, build configuration, and contributor documentation for version 1.1.0 are available at https://ai-post-editor-chat.admin440955.chatgpt.site/downloads/ai-post-editor-chat-1.1.0-source.zip.
+The preferred-form PHP, JavaScript, styles, tests, build configuration, and contributor documentation for version 1.2.0 are available at https://ai-post-editor-chat.admin440955.chatgpt.site/downloads/ai-post-editor-chat-1.2.0-source.zip.
 
 == Privacy ==
 
-When an editor sends an editing request, the current unsaved title, complete body, selected-block details, the prompt, and recent visible chat are transferred to the selected AI provider. Optional image-only requests send only the image prompt to the configured OpenAI image model; the generated image is stored in the WordPress Media Library. If configured failover is enabled after a transient error, the same editing data may be transferred to the secondary provider. Review the provider's terms and do not submit content you are not permitted to share.
+When an editor sends an editing request, the current unsaved title, complete body, selected-block details, the prompt, and recent visible chat are transferred to the selected AI provider. Optional image requests send the image prompt and selected post text to the configured OpenAI image model, or the complete post body when no text is selected; the generated image is stored in the WordPress Media Library. If configured failover is enabled after a transient error, the same editing data may be transferred to the secondary provider. Review the provider's terms and do not submit content you are not permitted to share.
 
 API requests originate from WordPress/PHP. Keys are never sent to editor JavaScript. OpenAI requests set `store: false`. This plugin does not load remote scripts, fonts, tracking pixels, or analytics.
 
