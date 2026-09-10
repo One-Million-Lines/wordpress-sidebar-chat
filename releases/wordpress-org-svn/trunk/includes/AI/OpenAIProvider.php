@@ -158,6 +158,12 @@ final class OpenAIProvider extends AbstractProvider {
 			);
 		}
 
+		$post_body     = trim( (string) ( $config['post_body'] ?? '' ) );
+		$final_prompt  = $prompt;
+		if ( '' !== $post_body ) {
+			$final_prompt = "Post context (for reference only, do not reproduce verbatim):\n" . $post_body . "\n\nImage request: " . $prompt;
+		}
+
 		$response = $this->request(
 			self::IMAGES_URL,
 			array(
@@ -165,13 +171,12 @@ final class OpenAIProvider extends AbstractProvider {
 				'headers'             => $this->headers( $config ),
 				'body'                => wp_json_encode(
 					array(
-						'model'           => $model,
-						'prompt'          => $prompt,
-						'n'               => 1,
-						'size'            => (string) $config['image_size'],
-						'quality'         => (string) $config['image_quality'],
-						'output_format'   => 'png',
-						'response_format' => 'b64_json',
+						'model'         => $model,
+						'prompt'        => $final_prompt,
+						'n'             => 1,
+						'size'          => (string) $config['image_size'],
+						'quality'       => (string) $config['image_quality'],
+						'output_format' => 'png',
 					)
 				),
 				'timeout'             => (int) $config['timeout'],

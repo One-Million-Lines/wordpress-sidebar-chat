@@ -6,6 +6,11 @@ All notable changes will be documented here. The project follows semantic versio
 
 - Nothing yet.
 
+## [1.1.1] - 2026-08-26
+
+- Fixed image generation for `gpt-image-1`: removed the unsupported `response_format` parameter that caused the provider to reject requests.
+- Image generation now sends the current post body as context alongside the image prompt so the LLM can generate contextually relevant images.
+
 ## [1.1.0] - 2026-08-26
 
 - Preserved the active editor chat state, history, and proposal when switching between sidebar and expanded views.
