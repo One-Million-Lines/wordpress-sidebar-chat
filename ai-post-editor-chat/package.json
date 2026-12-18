@@ -1,6 +1,6 @@
 {
   "name": "ai-post-editor-chat",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "private": true,
   "description": "Gutenberg sidebar client for AI Post Editor Chat.",
   "license": "GPL-2.0-or-later",
@@ -14,8 +14,8 @@
     "format": "wp-scripts format src"
   },
   "devDependencies": {
-    "@wordpress/scripts": "^30.22.0",
-    "typescript": "5.9.3"
+    "@wordpress/scripts": "^38.0.1",
+    "typescript": "7.1.2"
   },
   "dependencies": {},
   "engines": {

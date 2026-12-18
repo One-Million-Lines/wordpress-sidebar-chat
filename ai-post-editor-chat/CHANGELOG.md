@@ -6,6 +6,11 @@ All notable changes will be documented here. The project follows semantic versio
 
 - Nothing yet.
 
+## [1.2.2] - 2026-12-18
+
+### Changed
+- Updated build dependencies: `@wordpress/scripts` 38.x, TypeScript 7.x.
+
 ## [1.1.1] - 2026-08-26
 
 - Fixed image generation for `gpt-image-1`: removed the unsupported `response_format` parameter that caused the provider to reject requests.
