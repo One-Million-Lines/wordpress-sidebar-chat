@@ -1,5 +1,10 @@
 # AI Post Editor Chat for WordPress
 
+> [!WARNING]
+> This is a historical specification for an obsolete, unmaintained project.
+> The repository is closed and archived. Use MCP solutions directly from your AI
+> agent instead.
+
 Implementation-ready product and technical specification  
 Working plugin name: **AI Post Editor Chat**  
 Working slug: `ai-post-editor-chat`  

@@ -1,6 +1,10 @@
 # Contributing
 
-Thank you for helping improve AI Post Editor Chat.
+AI Post Editor Chat is obsolete, closed, and no longer maintained. The
+repository is archived and does not accept contributions, issues, or pull
+requests. Use MCP solutions directly from your AI agent instead.
+
+The following notes are retained only for historical reference.
 
 1. Discuss significant product or schema changes before implementation.
 2. Keep changes scoped to Gutenberg posts/pages and the normalized provider contract.

@@ -4,7 +4,9 @@ All notable changes will be documented here. The project follows semantic versio
 
 ## [Unreleased]
 
-- Nothing yet.
+- Project retired and repository archived.
+- Use MCP solutions directly from your AI agent instead of this plugin.
+- No further maintenance, security updates, or releases are planned.
 
 ## [1.2.2] - 2026-12-18
 

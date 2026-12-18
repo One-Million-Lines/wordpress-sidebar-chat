@@ -12,6 +12,8 @@ A safe, provider-neutral AI writing assistant in the Gutenberg post and page edi
 
 == Description ==
 
+IMPORTANT: This plugin is obsolete and no longer maintained. It will receive no bug fixes, security updates, or new releases. Use MCP solutions directly from your AI agent instead. Existing users may continue to use the plugin at their own risk.
+
 AI Post Editor Chat adds an AI Editor sidebar to the WordPress block editor. It sends the current unsaved title, complete serialized Gutenberg body, the user's request, and recent visible chat messages to an administrator-configured OpenAI or Anthropic account.
 
 The assistant returns a conversational reply and a separate structured edit proposal. Focused edits use block-level operations so unrelated blocks and formatting remain untouched. The default mode requires review before applying. Applied edits change only the open editor state: this plugin never saves, schedules, or publishes a post.

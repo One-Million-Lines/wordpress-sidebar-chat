@@ -1,8 +1,15 @@
 # Security policy and threat model
 
+> [!WARNING]
+> **This project is obsolete and no longer maintained.** No security reports
+> can be investigated, and no security fixes will be issued. Use MCP solutions
+> directly from your AI agent instead. Continued use of this plugin is at your
+> own risk.
+
 ## Reporting
 
-Please do not publish a suspected vulnerability before maintainers have had a reasonable opportunity to investigate. Until a dedicated private reporting address is established, open a minimal GitHub issue asking for a private contact channel without including exploit details or secrets.
+The project is closed and archived; vulnerability reports will not be
+investigated. Do not include credentials or private data in public reports.
 
 ## Security boundaries
 

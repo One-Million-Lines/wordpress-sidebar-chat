@@ -2,7 +2,7 @@
   "name": "ai-post-editor-chat",
   "version": "1.2.2",
   "private": true,
-  "description": "Gutenberg sidebar client for AI Post Editor Chat.",
+  "description": "Deprecated and unmaintained WordPress Gutenberg sidebar client; use MCP solutions from your AI agent instead.",
   "license": "GPL-2.0-or-later",
   "scripts": {
     "build": "wp-scripts build",
